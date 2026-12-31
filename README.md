@@ -10,7 +10,7 @@ Hover over any pixel to read its exact color, click to lock it in place, and cop
 
 ### Try it live
 
-**[pixelview-six.vercel.app](https://pixelview.aatifahmad123.workers.dev/)**
+**[https://pixelview.aatifahmad123.workers.dev](https://pixelview.aatifahmad123.workers.dev/)**
 
 ![PixelView demo](./public/demo-image.png)
 
